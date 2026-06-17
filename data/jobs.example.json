@@ -1,0 +1,41 @@
+[
+  {
+    "id": "python-backend-001",
+    "title": "Python Backend Developer",
+    "company": "Example Company",
+    "portal": "draft",
+    "url": "https://example.com/jobs/python-backend-001",
+    "location": "Remote",
+    "description": "Build REST APIs and internal automation tools using Python and FastAPI.",
+    "requirements": [
+      "Python",
+      "FastAPI",
+      "REST APIs",
+      "SQL"
+    ],
+    "questions": [
+      "When can you start?",
+      "Are you authorized to work in this location?",
+      "What is your expected salary?"
+    ],
+    "easy_apply": true
+  },
+  {
+    "id": "frontend-react-001",
+    "title": "React Frontend Engineer",
+    "company": "Frontend Studio",
+    "portal": "draft",
+    "url": "https://example.com/jobs/frontend-react-001",
+    "location": "Hybrid",
+    "description": "Build user interfaces with React, TypeScript, and design systems.",
+    "requirements": [
+      "React",
+      "TypeScript",
+      "CSS"
+    ],
+    "questions": [
+      "When can you start?"
+    ],
+    "easy_apply": false
+  }
+]

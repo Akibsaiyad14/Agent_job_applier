@@ -1,0 +1,24 @@
+{
+  "name": "Your Name",
+  "email": "you@example.com",
+  "phone": "+91 00000 00000",
+  "location": "Your City",
+  "resume_path": "data/resume.pdf",
+  "skills": [
+    "Python",
+    "FastAPI",
+    "REST APIs",
+    "Automation",
+    "SQL"
+  ],
+  "experience_years": 2,
+  "links": {
+    "github": "https://github.com/yourname",
+    "linkedin": "https://linkedin.com/in/yourname"
+  },
+  "answers": {
+    "Are you authorized to work in this location?": "Yes.",
+    "When can you start?": "I can discuss a suitable start date.",
+    "What is your expected salary?": "I am open to discussing compensation based on the role, responsibilities, and overall fit."
+  }
+}

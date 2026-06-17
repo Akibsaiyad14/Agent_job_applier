@@ -1,0 +1,77 @@
+[
+  {
+    "id": "python-backend-target-001",
+    "title": "Python Backend Developer",
+    "company": "Target Backend Company",
+    "portal": "draft",
+    "url": "https://example.com/jobs/python-backend-target-001",
+    "location": "Remote / India",
+    "description": "Build scalable backend APIs, database models, and production services using Python, Django REST Framework, FastAPI, PostgreSQL, Redis, and Celery.",
+    "requirements": [
+      "Python",
+      "Django REST Framework",
+      "FastAPI",
+      "PostgreSQL",
+      "RESTful API Design",
+      "Redis",
+      "Celery",
+      "Docker"
+    ],
+    "questions": [
+      "Tell us about yourself.",
+      "When can you start?",
+      "What is your expected salary?",
+      "Are you authorized to work in this location?"
+    ],
+    "easy_apply": true
+  },
+  {
+    "id": "ai-ml-engineer-target-001",
+    "title": "AI/ML Engineer",
+    "company": "Target AI Company",
+    "portal": "draft",
+    "url": "https://example.com/jobs/ai-ml-engineer-target-001",
+    "location": "Remote / Hybrid",
+    "description": "Develop machine learning systems, anomaly detection workflows, analytics pipelines, and computer vision applications for industrial data.",
+    "requirements": [
+      "Python",
+      "Machine Learning",
+      "Anomaly Detection",
+      "Pandas",
+      "NumPy",
+      "TensorFlow",
+      "Computer Vision",
+      "Time-Series Analysis"
+    ],
+    "questions": [
+      "Tell us about yourself.",
+      "When can you start?",
+      "Are you willing to relocate?"
+    ],
+    "easy_apply": true
+  },
+  {
+    "id": "computer-vision-target-001",
+    "title": "Computer Vision Engineer",
+    "company": "Target Vision Company",
+    "portal": "draft",
+    "url": "https://example.com/jobs/computer-vision-target-001",
+    "location": "India",
+    "description": "Build real-time object detection and monitoring systems using OpenCV, YOLOv8, Python, video streams, and edge deployment workflows.",
+    "requirements": [
+      "Python",
+      "OpenCV",
+      "YOLO",
+      "YOLOv8",
+      "Computer Vision",
+      "Deep Learning",
+      "Real-time Inference"
+    ],
+    "questions": [
+      "Tell us about yourself.",
+      "When can you start?",
+      "What is your expected salary?"
+    ],
+    "easy_apply": true
+  }
+]
